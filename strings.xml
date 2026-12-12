@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="accessibility_description">Lets Dynamic Island detect screenshots, screen recording, fingerprint and face unlock prompts, and the foreground app so it can stay out of the way. It does not read screen content.</string>
+</resources>
